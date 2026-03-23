@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serene | Mental Health Journal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main id="app-container">
+        <section id="view-content" class="fade-in"></section>
+    </main>
+
+    <nav class="bottom-nav">
+        <button onclick="router('home')" class="nav-item">🏠<span>Home</span></button>
+        <button onclick="router('journal')" class="nav-item">✍️<span>Journal</span></button>
+        <button onclick="router('habits')" class="nav-item">🌱<span>Habits</span></button>
+        <button onclick="router('insights')" class="nav-item">📊<span>Insights</span></button>
+    </nav>
+
+    <script src="app.js"></script>
+</body>
+</html>
